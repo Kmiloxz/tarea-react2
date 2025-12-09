@@ -1,0 +1,142 @@
+/* ------------------------------------------------------
+   ESTILO VINTAGE para la página de Bogotá
+   Usa tus variables OKLCH sin modificarlas
+-------------------------------------------------------*/
+
+/* Fondo de papel antiguo */
+.bg-container {
+  min-height: 100vh;
+  padding: 50px;
+  background-color: var(--background);
+  background-image: url("https://www.transparenttextures.com/patterns/aged-paper.png");
+  color: var(--foreground);
+  font-family: var(--font-serif);
+}
+
+/* ------------------ TITULO ------------------ */
+.title-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.title-header h1 {
+  font-size: 60px;
+  letter-spacing: 10px;
+  border-bottom: 4px solid var(--foreground);
+  display: inline-block;
+  padding-bottom: 10px;
+  font-weight: 600;
+}
+
+.population {
+  font-style: italic;
+  font-size: 20px;
+  opacity: 0.7;
+  margin-top: 10px;
+}
+
+/* ------------------ IMAGEN PRINCIPAL ------------------ */
+.image-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 35px;
+}
+
+.main-image {
+  width: 80%;
+  max-width: 900px;
+  border: 4px solid var(--foreground);
+  border-radius: 4px;
+  filter: sepia(55%) contrast(120%);
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+/* ------------------ CAJA DE DESCRIPCIÓN ------------------ */
+.description-box {
+  max-width: 850px;
+  margin: 0 auto 50px auto;
+  background: var(--card);
+  padding: 25px;
+  border: 1px solid var(--foreground);
+  box-shadow: inset 0 0 20px rgba(0,0,0,0.15);
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+/* ------------------ CARDS VINTAGE ------------------ */
+.cards-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* shadcn card + vintage overrides */
+.vintage-card {
+  background: var(--card);
+  color: var(--card-foreground);
+  border: 2px solid var(--foreground);
+  border-radius: 0;
+  width: 320px;
+  padding: 15px;
+  box-shadow: 3px 3px 10px rgba(0,0,0,0.2);
+  font-family: var(--font-serif);
+}
+
+.vintage-card h3,
+.vintage-card .card-title {
+  font-size: 26px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* ------------------ BOTÓN VINTAGE ------------------ */
+.vintage-button {
+  background: var(--secondary);
+  color: var(--secondary-foreground);
+  border: 2px solid var(--foreground);
+  padding: 12px 30px;
+  font-family: var(--font-serif);
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.vintage-button:hover {
+  background: var(--accent);
+  color: var(--accent-foreground);
+}
+
+.back-btn-wrapper {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.main-image {
+  width: 80%;
+  max-width: 900px;
+  border: 4px solid var(--foreground);
+  border-radius: 4px;
+  filter: sepia(55%) contrast(120%);
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  transition: filter 0.4s ease, transform 0.3s ease;
+}
+
+/* Hover: quitar filtro y hacerla ligeramente más grande */
+.main-image:hover {
+  filter: none;
+  transform: scale(1.02);
+}
+
+/* Imagen vintage con filtro inicial */
+.vintage-img {
+  filter: sepia(70%) contrast(120%);
+  transition: filter 0.5s ease, transform 0.4s ease;
+}
+
+/* Hover: se revela el color original */
+.vintage-img:hover {
+  filter: none;
+  transform: scale(1.02);
+}
+
